@@ -1,0 +1,2 @@
+# megasena-full
+megasena create 
